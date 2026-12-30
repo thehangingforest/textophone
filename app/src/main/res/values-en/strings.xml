@@ -20,4 +20,5 @@
     <string name="language">Language</string>
     <string name="lang_fr">Français (FR)</string>
     <string name="lang_en">English (EN)</string>
+    <string name="about">About</string>
 </resources>

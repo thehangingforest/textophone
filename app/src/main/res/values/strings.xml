@@ -21,4 +21,7 @@
     <string name="language">Langue</string>
     <string name="lang_fr">Français (FR)</string>
     <string name="lang_en">English (EN)</string>
+    <string name="about">À propos</string>
+    <string name="about_body">Textophone\nby the hanging forest 2027</string>
+    <string name="about_url">https://github.com/thehangingforest/textophone</string>
 </resources>

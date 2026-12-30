@@ -2,6 +2,7 @@ package org.hermes.dicteefr
 
 import android.Manifest
 import android.app.Activity
+import android.app.AlertDialog
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
@@ -10,10 +11,13 @@ import android.content.pm.PackageManager
 import android.content.res.Configuration
 import android.graphics.Typeface
 import android.os.Bundle
+import android.text.SpannableString
 import android.text.SpannableStringBuilder
 import android.text.Spanned
+import android.text.method.LinkMovementMethod
 import android.text.style.StyleSpan
 import android.text.style.ForegroundColorSpan
+import android.text.style.URLSpan
 import android.widget.Button
 import android.widget.ImageButton
 import android.widget.PopupMenu
@@ -107,10 +111,12 @@ class MainActivity : Activity() {
         val p = PopupMenu(this, anchor)
         p.menu.add(0, 1, 0, getString(R.string.theme))
         p.menu.add(0, 2, 0, getString(R.string.language))
+        p.menu.add(0, 3, 0, getString(R.string.about))
         p.setOnMenuItemClickListener { item ->
             when (item.itemId) {
                 1 -> showThemeMenu(anchor)
                 2 -> showLangMenu(anchor)
+                3 -> showAbout()
             }
             true
         }
@@ -151,6 +157,22 @@ class MainActivity : Activity() {
             true
         }
         p.show()
+    }
+
+    private fun showAbout() {
+        val url = getString(R.string.about_url)
+        val text = getString(R.string.about_body) + "\n\n" + url
+        val span = SpannableString(text)
+        val i = text.indexOf(url)
+        span.setSpan(URLSpan(url), i, i + url.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        val dialog = AlertDialog.Builder(this)
+            .setTitle(getString(R.string.about))
+            .setMessage(span)
+            .setPositiveButton(android.R.string.ok, null)
+            .create()
+        dialog.show()
+        dialog.findViewById<TextView>(android.R.id.message)?.movementMethod =
+            LinkMovementMethod.getInstance()
     }
 
     private fun applyTheme(mode: String) {

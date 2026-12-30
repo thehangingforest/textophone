@@ -18,7 +18,7 @@ Fonctionnalités :
 - Dictée vocale 100 % hors-ligne, streaming en direct ;
 - Français et anglais : la langue choisie pilote l'interface et le moteur ;
 - Thème clair, sombre ou « suivre le système » ;
-- Menu 3 points en haut à droite : Thème, Langue ;
+- Menu 3 points en haut à droite : Thème, Langue, À propos ;
 - Aucune dépendance externe, aucun GPU, aucun navigateur.
 
 ## Architecture
@@ -31,7 +31,7 @@ Une seule permission : `RECORD_AUDIO`. Aucune permission `INTERNET` dans le mani
 
 ## État
 
-Version 0.1.0, `minSdk 26` / `targetSdk 33`. APK signée v2/v3, testée sur le Redmi d'Axel (« marche c'est super »). Le menu, le thème et la langue anglaise ont été vérifiés par compilation, badging et présence des assets ; leur test en réel sur l'appareil reste à faire — à confirmer. Dépôt public : https://github.com/thehangingforest/textophone. Pas de fiche F-Droid ni Play.
+Version 0.1.1, `minSdk 26` / `targetSdk 33`. APK signée v2/v3, testée sur le Redmi d'Axel (« marche c'est super »). Le menu, le thème et la langue anglaise ont été vérifiés par compilation, badging et présence des assets ; leur test en réel sur l'appareil reste à faire — à confirmer. Dépôt public : https://github.com/thehangingforest/textophone. Pas de fiche F-Droid ni Play.
 
 ## Licence
 
@@ -59,7 +59,7 @@ Les modèles sont déjà dans `app/src/main/assets/`. `MODELS=<dossier>` les rem
 
 `build-apk.sh` enchaîne : vérification NDK, compilation Rust (`libtinyasr.a`), copie des assets, `gradle assembleRelease`, `zipalign -f -p 4`, signature `apksigner --v2` (v1 désactivée), vérification. La configuration release lit `keystore.properties` (non commité : `storeFile`, `storePassword`, `keyAlias`, `keyPassword`) ; à défaut un `debug.keystore` est généré.
 
-Installation : `adb install <apk>` (resté bloqué `INSTALL_FAILED_USER_RESTRICTED` sur MIUI lors du chantier), ou installer à la main depuis le fichier. L'APK du 2026-12-30 est `textophone-2026-12-30.apk` (65 783 521 o, sha256 `46bde02b7e0b60f315c91a3004f9c08139c2aadb48cec66688f60d391d083035`), jointe à la release v0.1.0.
+Installation : `adb install <apk>` (resté bloqué `INSTALL_FAILED_USER_RESTRICTED` sur MIUI lors du chantier), ou installer à la main depuis le fichier. L'APK 0.1.1 du 2026-12-30 est `textophone-2026-12-30.apk` (65 787 617 o, sha256 `695959fbe7afaa9fc6139a001bc48a6c6687ba62f32b0189978fac501e03f597`), jointe à la release v0.1.1. La 0.1.0 reste sur la release v0.1.0.
 
 ## Limites connues
 
@@ -95,7 +95,7 @@ Features:
 - 100 % offline voice dictation, live streaming;
 - French and English: the chosen language drives both the interface and the engine;
 - Light, dark or "follow system" theme;
-- 3-dot menu top right: Theme, Language;
+- 3-dot menu top right: Theme, Language, About;
 - No external dependency, no GPU, no browser.
 
 ## Architecture
@@ -108,7 +108,7 @@ A single permission: `RECORD_AUDIO`. No `INTERNET` permission in the manifest. N
 
 ## Status
 
-Version 0.1.0, `minSdk 26` / `targetSdk 33`. APK signed v2/v3, tested on Axel's Redmi ("marche c'est super"). The menu, theme and English language were verified by compilation, badging and presence of the assets; their real-device test remains to be done — to be confirmed. Public repository: https://github.com/thehangingforest/textophone. No F-Droid listing and no Play listing.
+Version 0.1.1, `minSdk 26` / `targetSdk 33`. APK signed v2/v3, tested on Axel's Redmi ("marche c'est super"). The menu, theme and English language were verified by compilation, badging and presence of the assets; their real-device test remains to be done — to be confirmed. Public repository: https://github.com/thehangingforest/textophone. No F-Droid listing and no Play listing.
 
 ## Licence
 
@@ -136,7 +136,7 @@ The models are already in `app/src/main/assets/`. `MODELS=<directory>` replaces 
 
 `build-apk.sh` chains: NDK check, Rust build (`libtinyasr.a`), asset copy, `gradle assembleRelease`, `zipalign -f -p 4`, `apksigner --v2` signing (v1 disabled), verification. The release config reads `keystore.properties` (not committed: `storeFile`, `storePassword`, `keyAlias`, `keyPassword`); failing that a `debug.keystore` is generated.
 
-Installation: `adb install <apk>` (stayed blocked on `INSTALL_FAILED_USER_RESTRICTED` on MIUI during the work), or install by hand from the file. The 2026-12-30 APK is `textophone-2026-12-30.apk` (65,783,521 bytes, sha256 `46bde02b7e0b60f315c91a3004f9c08139c2aadb48cec66688f60d391d083035`), attached to release v0.1.0.
+Installation: `adb install <apk>` (stayed blocked on `INSTALL_FAILED_USER_RESTRICTED` on MIUI during the work), or install by hand from the file. The 0.1.1 APK of 2026-12-30 is `textophone-2026-12-30.apk` (65,787,617 bytes, sha256 `695959fbe7afaa9fc6139a001bc48a6c6687ba62f32b0189978fac501e03f597`), attached to release v0.1.1. 0.1.0 stays on release v0.1.0.
 
 ## Known limits
 
