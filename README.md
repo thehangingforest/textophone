@@ -1,5 +1,25 @@
 # Textophone
-
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⢀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⡶⣟⡿⣯⢿⣻⣦⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣾⣗⡿⣯⢿⡽⣯⢷⣗⣯⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠀⠀⢀⠀⢺⣗⣯⢿⡽⣯⢿⡽⣯⢷⣻⢾⡅⠀⠀⠀⠀⠀⡀⠀⠀⡀⠀⠀⡀⠀⠀⡀⠀⠀⡀⠀⠀⡀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠀⠀⠀⣹⢷⣻⡽⣯⢿⡽⣯⢿⡽⣯⣟⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⣺⡯⣷⣻⡽⣯⢿⡽⣯⣟⡷⣯⡇⠀⠀⠀⠀⢀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣺⣽⣻⣞⣯⢿⡽⣯⢷⡯⣟⡷⡇⠀⠀⠀⠀⣷⢷⣟⣿⠀⠀⠀⠀⡀⠀⠀⡀⠀⠀⡀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠂⠀⠀⠀⠀⠀⠀⠀⣺⣗⣿⣺⡽⣯⢿⡽⣯⢿⡽⣯⡇⠀⠀⠀⠀⣿⡽⣾⣺⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢐⣬⡄⠀⢺⣳⣟⡾⣯⢿⡽⣯⢿⡽⣯⢷⡇⠀⢰⣴⠀⣯⢿⡽⣾⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⡀⠀⢿⣇⠀⠘⡷⣯⢿⡽⣯⢿⡽⣯⢿⣽⡻⠀⠀⣾⡏⠀⡿⣽⢯⣿⠀⠀⠀⠀⠀⡀⠄⠀⠀⢀⠀⠀⡀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣟⣆⠀⠈⠻⣽⡯⣿⢽⡯⣿⡽⠞⠁⢀⡼⡿⠀⠀⣿⢽⣻⢾⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⣷⢤⡀⠀⠉⠉⠋⠉⠁⠀⣀⡴⣯⠟⠀⠀⠀⣿⢽⡯⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠂⠀⠀⠀⠀⠀⠀⠀⠈⠛⠯⢷⣶⢶⡴⣖⣾⠾⠯⠋⠁⠀⠀⠀⠀⣿⢽⡯⣿⠀⠀⠀⠀⠀⠄⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⢩⣿⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⢽⡯⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠂⠁⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⢾⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⢽⡯⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠀⠀⣀⣈⣀⣀⣀⣀⣀⣸⣻⣀⣀⣀⣀⣀⣀⣀⡀⠀⠀⣿⢽⡯⣿⠀⠀⠀⠀⠀⠁⠀⠀⠂⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⠻⠹⠫⠻⠫⠻⠺⠫⠻⠝⠯⠻⠝⠯⠻⠃⠀⠀⣿⢽⡯⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠂⠀⠀⠀⠀⠀⣠⣀⣄⣠⣀⣄⣠⣀⣄⣠⣀⣠⣀⣠⣀⣠⣀⣄⣠⣘⠋⠛⣃⣄⡀⠀⠀⠀⠄⠀⠀⠀⠀⠀⢀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠘⠛⠚⠋⠓⠛⠓⠛⠓⠛⠙⠓⠛⠙⠋⠓⠛⠙⠚⠛⠃⠘⠛⠚⠃⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠀⢤⣄⣤⣠⣤⣠⣄⣤⣠⣄⣤⣠⣤⣠⡤⣄⣤⣄⣤⣄⣤⣄⣤⣠⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠀⠀⠚⠙⠙⠑⠙⠑⠋⠓⠙⠙⠊⠋⠊⠓⠙⠙⠑⠙⠑⠙⠊⠓⠙⠑⠋⠀⠀⠀⠀⠀⠁⠀⠀⠀⠀⠀⠀
 **Tu parles, j'écris.**
 
 Dictée vocale hors-ligne sur Android. On parle, le texte apparaît ; on le copie ou on le partage. Rien ne sort du téléphone.
@@ -8,11 +28,14 @@ Dictée vocale hors-ligne sur Android. On parle, le texte apparaît ; on le copi
 
 Dicter une note ou un prompt sans navigateur, sans compte, sans API, sans cloud et sans attendre le réseau. Le moteur tourne sur l'appareil, avec ses modèles embarqués : l'audio reste dans la poche. C'est la version téléphone d'une chaîne de dictée déjà montée sur PC avec le même moteur.
 
-L'idée qui vaut le détour : **tout n'a pas besoin de passer par l'agent**. Parfois on veut juste un moyen de dicter pour copier-coller — glisser un texte dans une note, un message, un champ, une consigne — sans réveiller un assistant, sans contexte, sans conversation. Un outil, pas un interlocuteur. Le presse-papiers reste la sortie la plus honnête qui soit.
+L'idée qui vaut le détour : **tout n'a pas besoin de passer par l'agent**. Parfois on veut juste un moyen de dicter pour copier-coller — glisser un texte dans une note, un message, un champ, une consigne — sans réveiller un assistant, sans contexte, sans conversation. Un outil, pas un interlocuteur. 
+Le presse-papiers reste la sortie la plus honnête qui soit.
 
 ## Ce que fait l'appli
 
-Un bouton « Dicter » lance l'écoute. Les mots validés s'écrivent en noir, l'hypothèse en cours en italique gris, le texte se ponctue à la fin du tour. « Copier » met le texte dans le presse-papiers, « Partager » l'envoie à une autre appli.
+Un bouton « Dicter » lance l'écoute. Les mots validés s'écrivent en noir, l'hypothèse en cours en italique gris, le texte se ponctue à la fin du tour. 
+« Copier » met le texte dans le presse-papiers, 
+« Partager » l'envoie à une autre appli.
 
 Fonctionnalités :
 - Dictée vocale 100 % hors-ligne, streaming en direct ;
