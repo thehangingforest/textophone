@@ -1,4 +1,4 @@
-package org.hermes.dicteefr
+package io.github.thehangingforest.textophone
 
 import java.nio.charset.StandardCharsets
 

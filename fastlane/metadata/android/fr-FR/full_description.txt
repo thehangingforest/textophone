@@ -1,0 +1,6 @@
+Textophone écrit ce que tu dis, sur le téléphone. Français et anglais. La reconnaissance tourne dans l'appareil : pas de compte, pas de réseau une fois l'appli installée.
+
+Le micro reste dans l'appli. Rien n'est envoyé.
+
+Logiciel libre, Apache-2.0.
+https://github.com/thehangingforest/textophone

@@ -54,7 +54,7 @@ Une seule permission : `RECORD_AUDIO`. Aucune permission `INTERNET` dans le mani
 
 ## État
 
-Version 0.1.1, `minSdk 26` / `targetSdk 33`. APK signée v2/v3, testée sur le Redmi d'Axel (« marche c'est super »). Le menu, le thème et la langue anglaise ont été vérifiés par compilation, badging et présence des assets ; leur test en réel sur l'appareil reste à faire — à confirmer. Dépôt public : https://github.com/thehangingforest/textophone. Pas de fiche F-Droid ni Play.
+Version 0.1.1 publiée (APK), `minSdk 26` / `targetSdk 33`. Le code vise désormais 0.1.2, identifiant `io.github.thehangingforest.textophone`. APK signée v2/v3, testée sur le Redmi d'Axel (« marche c'est super ») sous l'ancien identifiant `org.hermes.dicteefr` : cette installation ne se met pas à jour par-dessus. Le menu, le thème et la langue anglaise ont été vérifiés par compilation, badging et présence des assets ; leur test en réel sur l'appareil reste à faire — à confirmer. Dépôt public : https://github.com/thehangingforest/textophone. Canal retenu : F-Droid, fiche pas encore déposée.
 
 ## Licence
 
@@ -88,7 +88,7 @@ Installation : `adb install <apk>` (resté bloqué `INSTALL_FAILED_USER_RESTRICT
 
 - `arm64-v8a` seul (`abiFilters`), pas d'ABI 32 bits ni x86 ;
 - label affiché « Dictée FR », alors que le projet s'appelle Textophone et dicte aussi en anglais ;
-- identifiant `org.hermes.dicteefr` provisoire, en attente du nom et du package définitifs ;
+- identifiant `io.github.thehangingforest.textophone` (gravé pour F-Droid le 2026-12-30) ;
 - un modèle `.tzf` par session : une seule langue à la fois, pas de mélange FR/EN dans la même dictée ;
 - environ 75 Mo de modèles chargés en mémoire au démarrage (`fr-de.tzf` 37 013 290 o, `en-km.tzf` 34 618 350 o, `silero_vad.onnx` 2 204 103 o) ;
 - qualité en bruit de fond, latence de chargement et comportement hors du Redmi : à confirmer ;
@@ -131,7 +131,7 @@ A single permission: `RECORD_AUDIO`. No `INTERNET` permission in the manifest. N
 
 ## Status
 
-Version 0.1.1, `minSdk 26` / `targetSdk 33`. APK signed v2/v3, tested on Axel's Redmi ("marche c'est super"). The menu, theme and English language were verified by compilation, badging and presence of the assets; their real-device test remains to be done — to be confirmed. Public repository: https://github.com/thehangingforest/textophone. No F-Droid listing and no Play listing.
+Version 0.1.1 released (APK), `minSdk 26` / `targetSdk 33`. The code now targets 0.1.2, identifier `io.github.thehangingforest.textophone`. APK signed v2/v3, tested on Axel's Redmi ("marche c'est super") under the former identifier `org.hermes.dicteefr`: that install does not update in place. The menu, theme and English language were verified by compilation, badging and presence of the assets; their real-device test remains to be done — to be confirmed. Public repository: https://github.com/thehangingforest/textophone. Chosen channel: F-Droid, listing not submitted yet.
 
 ## Licence
 
@@ -165,7 +165,7 @@ Installation: `adb install <apk>` (stayed blocked on `INSTALL_FAILED_USER_RESTRI
 
 - `arm64-v8a` only (`abiFilters`), no 32-bit nor x86 ABI;
 - displayed label "Dictée FR", while the project is called Textophone and also dictates in English;
-- provisional identifier `org.hermes.dicteefr`, awaiting the final name and package;
+- identifier `io.github.thehangingforest.textophone` (set for F-Droid on 2026-12-30);
 - one `.tzf` model per session: a single language at a time, no FR/EN mixing within the same dictation;
 - about 75 MB of models loaded into memory at startup (`fr-de.tzf` 37 013 290 o, `en-km.tzf` 34 618 350 o, `silero_vad.onnx` 2 204 103 o);
 - quality in background noise, loading latency and behaviour off the Redmi: to be confirmed;

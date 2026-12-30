@@ -1,0 +1,6 @@
+Textophone writes down what you say, on the phone. French and English. Recognition runs on the device: no account, and no network once the app is installed.
+
+The microphone stays in the app. Nothing is uploaded.
+
+Free software, Apache-2.0.
+https://github.com/thehangingforest/textophone

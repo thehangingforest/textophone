@@ -1,4 +1,4 @@
-/* JNI pour tinyasr (API v10), org.hermes.dicteefr.TinyAsr.
+/* JNI pour tinyasr (API v10), io.github.thehangingforest.textophone.TinyAsr.
  * Deux modeles ASR coexistent (fr-de, en-km) + un VAD partage. startSession(lang)
  * choisit le tinyasr_models qui porte la langue demandee. Les modeles sont
  * passes en byte[] depuis Kotlin: tinyasr_load copie les buffers. */
@@ -50,7 +50,7 @@ static jstring json_to_jstring(JNIEnv *env, const char *s) {
     jbyteArray arr = (*env)->NewByteArray(env, (jsize)n);
     if (arr == NULL) return NULL;
     (*env)->SetByteArrayRegion(env, arr, 0, (jsize)n, (const jbyte *)s);
-    jclass cls = (*env)->FindClass(env, "org/hermes/dicteefr/TinyAsr");
+    jclass cls = (*env)->FindClass(env, "io/github/thehangingforest/textophone/TinyAsr");
     jstring out = NULL;
     if (cls != NULL) {
         jmethodID mid = (*env)->GetStaticMethodID(env, cls, "newStringUtf8", "([B)Ljava/lang/String;");
@@ -75,7 +75,7 @@ static tinyasr_models *load_one(JNIEnv *env, jbyteArray asr, jbyte *vad_p, jsize
 
 /* init(byte[] asrFr, byte[] asrEn, byte[] vad) -> String : NULL en cas de succes. */
 JNIEXPORT jstring JNICALL
-Java_org_hermes_dicteefr_TinyAsr_init(JNIEnv *env, jclass cls, jbyteArray asrFr, jbyteArray asrEn, jbyteArray vad) {
+Java_io_github_thehangingforest_textophone_TinyAsr_init(JNIEnv *env, jclass cls, jbyteArray asrFr, jbyteArray asrEn, jbyteArray vad) {
     (void)cls;
     char err[512] = {0};
     if (g_fr != NULL) return NULL; /* deja charge */
@@ -112,7 +112,7 @@ Java_org_hermes_dicteefr_TinyAsr_init(JNIEnv *env, jclass cls, jbyteArray asrFr,
 
 /* chunkMs() -> int (modele FR, identique pour EN) */
 JNIEXPORT jint JNICALL
-Java_org_hermes_dicteefr_TinyAsr_chunkMs(JNIEnv *env, jclass cls) {
+Java_io_github_thehangingforest_textophone_TinyAsr_chunkMs(JNIEnv *env, jclass cls) {
     (void)env; (void)cls;
     return (jint)tinyasr_chunk_ms(g_fr);
 }
@@ -120,7 +120,7 @@ Java_org_hermes_dicteefr_TinyAsr_chunkMs(JNIEnv *env, jclass cls) {
 /* startSession(String lang) -> String : NULL en cas de succes, sinon erreur.
  * lang = "fr" ou "en". Choisit le modele qui porte la langue. */
 JNIEXPORT jstring JNICALL
-Java_org_hermes_dicteefr_TinyAsr_startSession(JNIEnv *env, jclass cls, jstring lang) {
+Java_io_github_thehangingforest_textophone_TinyAsr_startSession(JNIEnv *env, jclass cls, jstring lang) {
     (void)cls;
     char err[512] = {0};
     const char *l = (lang != NULL) ? (*env)->GetStringUTFChars(env, lang, NULL) : "fr";
@@ -141,7 +141,7 @@ Java_org_hermes_dicteefr_TinyAsr_startSession(JNIEnv *env, jclass cls, jstring l
 
 /* push(float[] pcm, int n) -> String JSON (NULL si pas d'evenement) */
 JNIEXPORT jstring JNICALL
-Java_org_hermes_dicteefr_TinyAsr_push(JNIEnv *env, jclass cls, jfloatArray pcm, jint n) {
+Java_io_github_thehangingforest_textophone_TinyAsr_push(JNIEnv *env, jclass cls, jfloatArray pcm, jint n) {
     (void)cls;
     if (g_session == NULL || pcm == NULL || n <= 0) return NULL;
     jfloat *p = (*env)->GetFloatArrayElements(env, pcm, NULL);
@@ -154,7 +154,7 @@ Java_org_hermes_dicteefr_TinyAsr_push(JNIEnv *env, jclass cls, jfloatArray pcm, 
 
 /* finish() -> String JSON */
 JNIEXPORT jstring JNICALL
-Java_org_hermes_dicteefr_TinyAsr_finish(JNIEnv *env, jclass cls) {
+Java_io_github_thehangingforest_textophone_TinyAsr_finish(JNIEnv *env, jclass cls) {
     (void)cls;
     if (g_session == NULL) return NULL;
     return json_to_jstring(env, tinyasr_session_finish(g_session));
@@ -162,7 +162,7 @@ Java_org_hermes_dicteefr_TinyAsr_finish(JNIEnv *env, jclass cls) {
 
 /* release() */
 JNIEXPORT void JNICALL
-Java_org_hermes_dicteefr_TinyAsr_release(JNIEnv *env, jclass cls) {
+Java_io_github_thehangingforest_textophone_TinyAsr_release(JNIEnv *env, jclass cls) {
     (void)env; (void)cls;
     tinyasr_session_free(g_session); g_session = NULL;
     tinyasr_free(g_fr); g_fr = NULL;

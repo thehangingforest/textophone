@@ -1,0 +1,1 @@
+Application id set to io.github.thehangingforest.textophone. The 0.1.1 install (org.hermes.dicteefr) does not update in place.

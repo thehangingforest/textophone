@@ -1,4 +1,4 @@
-package org.hermes.dicteefr
+package io.github.thehangingforest.textophone
 
 import android.media.AudioFormat
 import android.media.AudioRecord

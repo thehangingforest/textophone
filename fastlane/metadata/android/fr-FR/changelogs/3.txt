@@ -1,0 +1,1 @@
+Identifiant gravé : io.github.thehangingforest.textophone. L'installation 0.1.1 (org.hermes.dicteefr) ne se met pas à jour par-dessus.

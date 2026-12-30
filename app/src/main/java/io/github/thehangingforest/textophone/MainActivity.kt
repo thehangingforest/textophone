@@ -1,4 +1,4 @@
-package org.hermes.dicteefr
+package io.github.thehangingforest.textophone
 
 import android.Manifest
 import android.app.Activity

@@ -1,4 +1,4 @@
-package org.hermes.dicteefr
+package io.github.thehangingforest.textophone
 
 /**
  * Parseur minimal du JSON de tinyasr (pas de dependance externe).

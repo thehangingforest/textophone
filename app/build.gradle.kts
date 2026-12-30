@@ -7,15 +7,15 @@ plugins {
 }
 
 android {
-    namespace = "org.hermes.dicteefr"   // provisoire, le gardien donnera le nom definitif
+    namespace = "io.github.thehangingforest.textophone"
     compileSdk = 33
 
     defaultConfig {
-        applicationId = "org.hermes.dicteefr"
+        applicationId = "io.github.thehangingforest.textophone"
         minSdk = 26
         targetSdk = 33
-        versionCode = 2
-        versionName = "0.1.1"
+        versionCode = 3
+        versionName = "0.1.2"
         ndk {
             abiFilters += listOf("arm64-v8a")
         }
