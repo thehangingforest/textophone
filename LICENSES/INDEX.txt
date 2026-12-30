@@ -1,0 +1,27 @@
+Textophone — licences des pièces réellement embarquées
+Paris, 2026-12-30
+
+Code de l'application (Kotlin, JNI, ressources)
+  Apache-2.0. Texte : ../LICENSE
+  Copyright 2026 Axel Ingé (the hangingforest).
+  Aucune dépendance Gradle externe.
+
+tinyasr (bibliothèque statique dans libtinyasr_jni.so)
+  Apache-2.0. Même texte : ../LICENSE
+  © dkaraush. https://github.com/dkaraush/tinyasr
+  GPL-3.0-or-later jusqu'au 2026-12-29, Apache-2.0 depuis
+  le commit ded454f. Pas de dépendance Cargo.
+
+fr-de.tzf , en-km.tzf
+  Apache-2.0, comme fichiers de modèles de tinyasr.
+  Données d'entraînement (non redistribuées) : YODAS v3,
+  ESPnet, CC BY 3.0. Attribution par source : fiche du
+  jeu de données. Voir ../NOTICE.
+
+silero_vad.onnx (Silero VAD v6.3, commit 63d4a2a7)
+  MIT. Texte intégral : silero-vad-MIT.txt
+  Copyright (c) 2020-present Silero Team.
+  SHA-256 f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31
+
+Outils de compilation (JDK, SDK, NDK, Kotlin, Gradle, Rust)
+  non redistribués.

@@ -1,0 +1,14 @@
+/.gradle/
+/local.properties
+/keystore.properties
+*.jks
+*.keystore
+/build/
+/app/build/
+/app/src/main/jniLibs/arm64-v8a/libtinyasr.a
+/app/src/main/jniLibs/arm64-v8a/include/
+/app/src/main/cpp/.cxx/
+.cxx/
+*.apk
+*.apk.idsig
+/app/src/main/assets/licenses/

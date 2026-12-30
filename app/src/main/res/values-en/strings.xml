@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dictée FR</string>
+    <string name="dictate">Dictate</string>
+    <string name="stop">Stop</string>
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="copied">Text copied</string>
+    <string name="loading">Loading fr-de model…</string>
+    <string name="loading_en">Loading en-km model…</string>
+    <string name="ready">Model ready · chunk %1$d ms</string>
+    <string name="listening">Listening…</string>
+    <string name="load_error">Error: %1$s</string>
+    <string name="mic_denied">Microphone permission denied: cannot dictate</string>
+    <string name="menu">Menu</string>
+    <string name="theme">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">Follow system</string>
+    <string name="language">Language</string>
+    <string name="lang_fr">Français (FR)</string>
+    <string name="lang_en">English (EN)</string>
+</resources>

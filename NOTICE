@@ -1,0 +1,45 @@
+Textophone
+Copyright 2026 Axel Ingé (the hangingforest, Paris)
+
+This product includes software and model files from the projects
+listed below. Their license texts are in LICENSE and LICENSES/.
+
+tinyasr
+  Copyright: dkaraush
+  License: Apache License 2.0 (same terms as LICENSE)
+  https://github.com/dkaraush/tinyasr
+  Relicensed from GPL-3.0-or-later to Apache-2.0 on 2026-12-29
+  (commit ded454f). The library, the quantized models and the
+  float32 checkpoints are covered. No Cargo dependencies.
+  Statically linked into libtinyasr_jni.so. The ONNX reader is
+  tinyasr's own (src/onnx.rs), not ONNX Runtime.
+
+Speech models shipped in this application
+  app/src/main/assets/fr-de.tzf
+  app/src/main/assets/en-km.tzf
+  License: Apache License 2.0, as part of tinyasr
+  ("tinyasr, including the model files in models/").
+  Training data, as stated by upstream: trained primarily on
+  YODAS v3 (ESPnet, CC BY 3.0,
+  https://huggingface.co/datasets/espnet/yodas3).
+  This application does not redistribute the YODAS corpus.
+  Per-source attribution is on the dataset card.
+  The Uzbek model (kotib.ai) is not included.
+
+Silero VAD
+  File: app/src/main/assets/silero_vad.onnx
+  SHA-256: f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31
+  This hash is src/silero_vad/data/silero_vad.onnx of
+  snakers4/silero-vad at commit 63d4a2a7 (release v6.3).
+  Copyright (c) 2020-present Silero Team
+  License: MIT. Full text: LICENSES/silero-vad-MIT.txt
+  https://github.com/snakers4/silero-vad
+  The repository LICENSE file is the MIT license. On 2026-10-25
+  the maintainer (snakers4) answered "MIT" on issue 816, which
+  closed a contradiction with a badge alt text saying
+  "CC BY-NC 4.0". That issue named a different file
+  (v6.2.3, SHA-256 1a153a22...). The file shipped here is the
+  v6.3 file above, under the same MIT license.
+
+Build tools (JDK 17, Android SDK / NDK r27c, Kotlin, Gradle,
+Rust) are used to compile and are not redistributed.

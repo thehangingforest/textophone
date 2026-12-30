@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Textophone icon-2026-12-30.OK.svg, calque 3 seulement (fond = ic_launcher_background) -->
+    <group
+        android:scaleX="0.78340442"
+        android:scaleY="0.78340442"
+        android:translateX="15.100379"
+        android:translateY="20.038932">
+        <group
+            android:scaleX="0.96444788"
+            android:scaleY="0.96444788"
+            android:translateX="86.48299"
+            android:translateY="-60.448347">
+            <path
+                android:fillColor="#F2EDE3"
+                android:pathData="M-58.749484,100.96887 c-0.000199,7.84663 5.991499,14.40364 13.828627,15.13334 v8.02475 h-11.304738 v2.82711 h25.445449 v-2.82711 h-11.304738 v-8.02475 c7.837128,-0.7297 13.828827,-7.28671 13.828628,-15.13334 h-2.835972 c0.000115,6.83261 -5.55604,12.37165 -12.410076,12.37185 h-0.0011 c-6.854035,-0.0002 -12.41019,-5.53924 -12.410075,-12.37185 z" />
+            <path
+                android:fillColor="#F2EDE3"
+                android:pathData="M-43.502871,77.442237 a9.7538764,9.6874376 0 0 0 -9.753875,9.687437 v13.839196 a9.7538764,9.6874376 0 0 0 19.50775,0 V87.129674 a9.7538764,9.6874376 0 0 0 -9.753875,-9.687437 z" />
+        </group>
+        <path
+            android:fillColor="#F2EDE3"
+            android:pathData="M32.256332,59.197186 h24.343536 v2.8635011 h-24.343536 z" />
+        <path
+            android:fillColor="#F2EDE3"
+            android:pathData="M32.262505,64.832436 h36.611744 v2.8635011 h-36.611744 z" />
+        <path
+            android:fillColor="#F2EDE3"
+            android:pathData="M32.208599,70.60717 h37.101002 v2.8635011 h-37.101002 z" />
+        <group
+            android:scaleX="0.55534097"
+            android:scaleY="0.55534097"
+            android:translateX="14.815985"
+            android:translateY="32.71718">
+            <path
+                android:fillColor="#F2EDE3"
+                android:pathData="M82.117613,-4.9560174 V53.775066 l5.752604,9.672698 5.752604,-9.672698 V-4.9560174 h-5.752604 z" />
+            <path
+                android:fillColor="#FF0909"
+                android:pathData="M84.337535,57.507748 l3.532682,5.940016 3.532682,-5.940016 z" />
+        </group>
+    </group>
+</vector>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dictée FR</string>
+    <string name="dictate">Dicter</string>
+    <string name="stop">Arrêter</string>
+    <string name="copy">Copier</string>
+    <string name="share">Partager</string>
+    <string name="copied">Texte copié</string>
+    <string name="loading">Chargement du modèle fr-de…</string>
+    <string name="loading_en">Chargement du modèle en-km…</string>
+    <string name="ready">Modèle prêt · chunk %1$d ms</string>
+    <string name="listening">À l\'écoute…</string>
+    <string name="load_error">Erreur : %1$s</string>
+    <string name="mic_denied">Permission micro refusée : dictée impossible</string>
+    <!-- menu -->
+    <string name="menu">Menu</string>
+    <string name="theme">Thème</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="theme_system">Suivre le système</string>
+    <string name="language">Langue</string>
+    <string name="lang_fr">Français (FR)</string>
+    <string name="lang_en">English (EN)</string>
+</resources>
