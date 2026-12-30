@@ -1,0 +1,1 @@
+Le source tinyasr est dans le dépôt (commit épinglé), le wrapper Gradle aussi. Le nom affiché est Textophone.

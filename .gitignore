@@ -12,3 +12,7 @@
 *.apk
 *.apk.idsig
 /app/src/main/assets/licenses/
+/.cache/
+/third_party/tinyasr/target/
+/app/src/main/cpp/include/tinyasr.h
+

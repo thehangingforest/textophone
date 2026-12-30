@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Dictée FR</string>
+    <string name="app_name">Textophone</string>
     <string name="dictate">Dicter</string>
     <string name="stop">Arrêter</string>
     <string name="copy">Copier</string>

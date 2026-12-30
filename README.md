@@ -73,10 +73,11 @@ Outils user-local, sans sudo : JDK 17, cmdline-tools Android + build-tools, NDK 
 export JAVA_HOME=<jdk 17>
 export ANDROID_HOME=<sdk android>
 export ANDROID_NDK_HOME=<ndk r27c>
-export TASRC=<clone de https://github.com/dkaraush/tinyasr>
 export PATH=$JAVA_HOME/bin:<gradle 8.9>/bin:$HOME/.cargo/bin:$ANDROID_HOME/platform-tools:$PATH
 bash build-apk.sh
 ```
+
+Le source tinyasr est dans le dépôt : `third_party/tinyasr` (Apache-2.0, commit `c2e03f26442ab2e4b9e14c3919a85eede2f86d84`, sans les modèles). `TASRC=<autre arbre>` le remplace. `./gradlew assembleRelease` compile cette lib avant le JNI. Le wrapper Gradle 8.9 est dans le dépôt.
 
 Les modèles sont déjà dans `app/src/main/assets/`. `MODELS=<dossier>` les remplace avant compilation. L'icône source est `icon.svg`.
 
@@ -150,10 +151,11 @@ User-local tools, no sudo: JDK 17, Android cmdline-tools + build-tools, NDK r27c
 export JAVA_HOME=<jdk 17>
 export ANDROID_HOME=<android sdk>
 export ANDROID_NDK_HOME=<ndk r27c>
-export TASRC=<clone of https://github.com/dkaraush/tinyasr>
 export PATH=$JAVA_HOME/bin:<gradle 8.9>/bin:$HOME/.cargo/bin:$ANDROID_HOME/platform-tools:$PATH
 bash build-apk.sh
 ```
+
+tinyasr source is in the repo: `third_party/tinyasr` (Apache-2.0, commit `c2e03f26442ab2e4b9e14c3919a85eede2f86d84`, models left out). `TASRC=<other tree>` overrides it. `./gradlew assembleRelease` builds that lib before the JNI. The Gradle 8.9 wrapper is in the repo.
 
 The models are already in `app/src/main/assets/`. `MODELS=<directory>` replaces them before the build. The source icon is `icon.svg`.
 

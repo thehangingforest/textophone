@@ -1,28 +1,56 @@
 #!/usr/bin/env bash
-# Compile la lib Rust statique tinyasr pour aarch64-linux-android et la depose
-# dans app/src/main/jniLibs/arm64-v8a/ (liee par CMake via IMPORTED).
+# libtinyasr.a (arm64). ANDROID_NDK_HOME required. Rust required.
+# Source is vendored at third_party/tinyasr (Apache-2.0). TASRC overrides it.
 set -euo pipefail
 
-: "${ANDROID_NDK_HOME:?ANDROID_NDK_HOME non defini (chemin du NDK, ex. ~/Android/Sdk/ndk/26.1.10909125)}"
-: "${TASRC:?TASRC non defini — clone https://github.com/dkaraush/tinyasr et exporte TASRC}"
 HERE="$(cd "$(dirname "$0")" && pwd)"
 DEST="$HERE/app/src/main/jniLibs/arm64-v8a"
-CLANG="$ANDROID_NDK_HOME/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android26-clang"
+INC="$HERE/app/src/main/cpp/include"
 
-[ -x "$CLANG" ] || { echo "clang NDK introuvable: $CLANG" >&2; exit 1; }
-[ -f "$TASRC/Cargo.toml" ] || { echo "sources Rust introuvables: $TASRC" >&2; exit 1; }
+# C API v10, one language. Same tinyasr.h as the 0.1.2 build.
+PIN="c2e03f26442ab2e4b9e14c3919a85eede2f86d84"
+TASRC="${TASRC:-$HERE/third_party/tinyasr}"
 
-# Cible deja installee a la main depuis l'archive rust-std-1.101.0 (cf. README du jour) :
-# rustup target add echouerait sur un conflit de fichiers. On verifie seulement sa presence.
-RUSTLIB="$(rustc --print sysroot)/lib/rustlib/aarch64-linux-android"
-[ -d "$RUSTLIB" ] || { echo "cible aarch64-linux-android absente de $RUSTLIB" >&2; exit 1; }
-echo "==> cible aarch64-linux-android presente ($RUSTLIB)"
+: "${ANDROID_NDK_HOME:?NDK missing. export ANDROID_NDK_HOME=<android-ndk-r27c>}"
 
-echo "==> cargo build --release --features c-api"
-( cd "$TASRC" && CC_aarch64_linux_android="$CLANG" \
-    cargo build --release --target aarch64-linux-android --features c-api )
+if [ ! -f "$TASRC/Cargo.toml" ]; then
+    echo "tinyasr source missing: $TASRC" >&2
+    exit 1
+fi
+if [ -f "$TASRC/PINNED" ] && [ "$(tr -d '[:space:]' < "$TASRC/PINNED")" != "$PIN" ]; then
+    echo "third_party/tinyasr PINNED is not $PIN" >&2
+    exit 1
+fi
 
-mkdir -p "$DEST/include"
-cp "$TASRC/target/aarch64-linux-android/release/libtinyasr.a" "$DEST/libtinyasr.a"
-cp "$TASRC/include/tinyasr.h" "$DEST/include/tinyasr.h"
-echo "==> $DEST/libtinyasr.a ($(stat -c%s "$DEST/libtinyasr.a") o)"
+if ! command -v rustc >/dev/null 2>&1 || ! command -v cargo >/dev/null 2>&1; then
+    echo "rustc/cargo missing. On the build machine:" >&2
+    echo "  rustup-init -y --default-toolchain stable" >&2
+    echo "  rustup target add aarch64-linux-android" >&2
+    exit 1
+fi
+
+HOST_TAG="linux-x86_64"
+CLANG="$ANDROID_NDK_HOME/toolchains/llvm/prebuilt/$HOST_TAG/bin/aarch64-linux-android26-clang"
+if [ ! -x "$CLANG" ]; then
+    echo "clang not found: $CLANG" >&2
+    exit 1
+fi
+
+if [ ! -d "$(rustc --print sysroot)/lib/rustlib/aarch64-linux-android" ]; then
+    if ! command -v rustup >/dev/null 2>&1; then
+        echo "target aarch64-linux-android missing and rustup is not installed" >&2
+        exit 1
+    fi
+    rustup target add aarch64-linux-android
+fi
+
+mkdir -p "$DEST" "$INC"
+export CC_aarch64_linux_android="$CLANG"
+export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$CLANG"
+(
+    cd "$TASRC"
+    cargo build --release --target aarch64-linux-android --features c-api
+)
+cp "$TASRC/target/aarch64-linux-android/release/libtinyasr.a" "$DEST/"
+cp "$TASRC/include/tinyasr.h" "$INC/"
+echo "ok: $DEST/libtinyasr.a"

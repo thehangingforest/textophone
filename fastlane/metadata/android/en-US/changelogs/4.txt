@@ -1,0 +1,1 @@
+tinyasr source is in the repo (pinned commit), and so is the Gradle wrapper. The displayed name is Textophone.
